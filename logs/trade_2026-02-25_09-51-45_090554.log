@@ -1,0 +1,21 @@
+2026-02-25 09:51:46.283 | WARNING  | modules.trade.qmt_trader:_init_qmt:103 - QMT配置不完整，将使用模拟模式
+2026-02-25 09:51:46.460 | INFO     | ui.main_window:__init__:78 - 程序启动成功
+2026-02-25 09:51:46.566 | INFO     | __main__:main:35 - 程序启动
+2026-02-25 09:52:03.140 | WARNING  | modules.query.data_fetcher:_fetch_from_akshare_em:160 - akshare_em获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-02-25 09:52:03.498 | WARNING  | modules.query.data_fetcher:_fetch_from_akshare_em:160 - akshare_em获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-02-25 09:52:03.838 | WARNING  | modules.query.data_fetcher:_fetch_from_akshare_em:160 - akshare_em获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-02-25 09:52:03.838 | INFO     | modules.query.data_fetcher:get_daily_data:365 - 数据源 akshare_em 失败，尝试下一个数据源...
+2026-02-25 09:52:03.838 | INFO     | modules.query.data_fetcher:get_daily_data:365 - 数据源 akshare_sina 失败，尝试下一个数据源...
+2026-02-25 09:52:03.872 | WARNING  | modules.query.data_fetcher:_fetch_from_eastmoney:241 - eastmoney获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-02-25 09:52:03.899 | WARNING  | modules.query.data_fetcher:_fetch_from_eastmoney:241 - eastmoney获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-02-25 09:52:03.928 | WARNING  | modules.query.data_fetcher:_fetch_from_eastmoney:241 - eastmoney获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-02-25 09:52:03.928 | INFO     | modules.query.data_fetcher:get_daily_data:365 - 数据源 eastmoney 失败，尝试下一个数据源...
+2026-02-25 09:52:04.086 | INFO     | modules.query.data_fetcher:_fetch_from_sina:287 - sina获取数据成功: 000519
+2026-02-25 09:52:04.092 | INFO     | modules.query.data_fetcher:get_daily_data:355 - 数据已缓存: D:\trae\trade\trade2.0\data\cache\000519_20240225_20260225.csv
+2026-02-25 09:52:04.092 | INFO     | modules.query.data_fetcher:get_daily_data:357 - 获取数据成功: 000519, 共 483 条记录, 数据源: sina
+2026-02-25 09:52:44.116 | INFO     | modules.query.data_fetcher:get_daily_data:342 - 跳过数据源 akshare_em（失败次数过多）
+2026-02-25 09:52:44.116 | INFO     | modules.query.data_fetcher:get_daily_data:365 - 数据源 akshare_sina 失败，尝试下一个数据源...
+2026-02-25 09:52:44.116 | INFO     | modules.query.data_fetcher:get_daily_data:342 - 跳过数据源 eastmoney（失败次数过多）
+2026-02-25 09:52:44.283 | INFO     | modules.query.data_fetcher:_fetch_from_sina:287 - sina获取数据成功: 000519
+2026-02-25 09:52:44.286 | INFO     | modules.query.data_fetcher:get_daily_data:355 - 数据已缓存: D:\trae\trade\trade2.0\data\cache\000519_20250222_20260225.csv
+2026-02-25 09:52:44.286 | INFO     | modules.query.data_fetcher:get_daily_data:357 - 获取数据成功: 000519, 共 243 条记录, 数据源: sina

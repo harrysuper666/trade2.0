@@ -1,0 +1,2 @@
+2026-02-25 14:37:58.891 | WARNING  | modules.trade.qmt_trader:_init_qmt:103 - QMT配置不完整，将使用模拟模式
+2026-02-25 14:37:59.235 | ERROR    | __main__:main:40 - 程序异常退出: 'MainWindow' object has no attribute 'analyze_btn'

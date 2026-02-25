@@ -1,0 +1,4 @@
+2026-02-24 14:34:06.588 | INFO     | modules.query.data_fetcher:_refresh_stock_list:50 - 股票列表已更新，共 5808 只股票
+2026-02-24 14:34:06.590 | WARNING  | modules.trade.qmt_trader:_init_qmt:103 - QMT配置不完整，将使用模拟模式
+2026-02-24 14:34:07.043 | INFO     | ui.main_window:__init__:78 - 程序启动成功
+2026-02-24 14:34:07.281 | INFO     | __main__:main:35 - 程序启动

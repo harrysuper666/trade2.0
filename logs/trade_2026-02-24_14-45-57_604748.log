@@ -1,0 +1,13 @@
+2026-02-24 14:45:59.500 | WARNING  | modules.trade.qmt_trader:_init_qmt:103 - QMT配置不完整，将使用模拟模式
+2026-02-24 14:46:00.027 | INFO     | ui.main_window:__init__:78 - 程序启动成功
+2026-02-24 14:46:00.225 | INFO     | __main__:main:35 - 程序启动
+2026-02-24 14:46:08.309 | INFO     | modules.query.data_fetcher:get_daily_data:181 - 数据已缓存: D:\trae\trade\trade2.0\data\cache\000001_20240224_20260224.csv
+2026-02-24 14:46:08.309 | INFO     | modules.query.data_fetcher:get_daily_data:183 - 获取数据成功: 000001, 共 483 条记录
+2026-02-24 14:46:18.760 | INFO     | modules.query.data_fetcher:get_daily_data:181 - 数据已缓存: D:\trae\trade\trade2.0\data\cache\000002_20240224_20260224.csv
+2026-02-24 14:46:18.761 | INFO     | modules.query.data_fetcher:get_daily_data:183 - 获取数据成功: 000002, 共 483 条记录
+2026-02-24 14:46:25.404 | INFO     | modules.query.data_fetcher:get_daily_data:181 - 数据已缓存: D:\trae\trade\trade2.0\data\cache\000516_20240224_20260224.csv
+2026-02-24 14:46:25.405 | INFO     | modules.query.data_fetcher:get_daily_data:183 - 获取数据成功: 000516, 共 483 条记录
+2026-02-24 14:47:14.794 | INFO     | modules.query.data_fetcher:get_daily_data:181 - 数据已缓存: D:\trae\trade\trade2.0\data\cache\000517_20240224_20260224.csv
+2026-02-24 14:47:14.794 | INFO     | modules.query.data_fetcher:get_daily_data:183 - 获取数据成功: 000517, 共 483 条记录
+2026-02-24 14:47:34.863 | INFO     | modules.query.data_fetcher:get_daily_data:181 - 数据已缓存: D:\trae\trade\trade2.0\data\cache\000517_20240201_20260224.csv
+2026-02-24 14:47:34.863 | INFO     | modules.query.data_fetcher:get_daily_data:183 - 获取数据成功: 000517, 共 494 条记录

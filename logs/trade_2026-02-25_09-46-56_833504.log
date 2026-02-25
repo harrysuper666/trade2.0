@@ -1,0 +1,3 @@
+2026-02-25 09:46:57.962 | WARNING  | modules.trade.qmt_trader:_init_qmt:103 - QMT配置不完整，将使用模拟模式
+2026-02-25 09:46:58.136 | INFO     | ui.main_window:__init__:78 - 程序启动成功
+2026-02-25 09:46:58.248 | INFO     | __main__:main:35 - 程序启动

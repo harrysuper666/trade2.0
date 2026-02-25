@@ -1,0 +1,4 @@
+2026-02-24 15:17:17.370 | WARNING  | modules.trade.qmt_trader:_init_qmt:103 - QMT配置不完整，将使用模拟模式
+2026-02-24 15:17:17.816 | INFO     | ui.main_window:__init__:78 - 程序启动成功
+2026-02-24 15:17:18.047 | INFO     | __main__:main:35 - 程序启动
+2026-02-24 15:31:27.338 | INFO     | modules.query.data_fetcher:get_daily_data:157 - 从缓存加载数据: 000517

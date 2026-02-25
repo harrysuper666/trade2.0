@@ -1,0 +1,17 @@
+2026-02-25 10:51:08.764 | WARNING  | modules.trade.qmt_trader:_init_qmt:103 - QMT配置不完整，将使用模拟模式
+2026-02-25 10:51:08.936 | INFO     | ui.main_window:__init__:85 - 程序启动成功
+2026-02-25 10:51:09.087 | INFO     | __main__:main:35 - 程序启动
+2026-02-25 10:51:40.692 | WARNING  | modules.query.data_fetcher:_fetch_from_akshare_em:161 - akshare_em获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-02-25 10:51:41.192 | WARNING  | modules.query.data_fetcher:_fetch_from_akshare_em:161 - akshare_em获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-02-25 10:51:41.662 | WARNING  | modules.query.data_fetcher:_fetch_from_akshare_em:161 - akshare_em获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-02-25 10:51:41.663 | INFO     | modules.query.data_fetcher:get_daily_data:368 - 数据源 akshare_em 失败，尝试下一个数据源...
+2026-02-25 10:51:41.665 | INFO     | modules.query.data_fetcher:get_daily_data:368 - 数据源 akshare_sina 失败，尝试下一个数据源...
+2026-02-25 10:51:41.755 | WARNING  | modules.query.data_fetcher:_fetch_from_eastmoney:242 - eastmoney获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-02-25 10:51:41.858 | WARNING  | modules.query.data_fetcher:_fetch_from_eastmoney:242 - eastmoney获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-02-25 10:51:41.954 | WARNING  | modules.query.data_fetcher:_fetch_from_eastmoney:242 - eastmoney获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-02-25 10:51:41.954 | INFO     | modules.query.data_fetcher:get_daily_data:368 - 数据源 eastmoney 失败，尝试下一个数据源...
+2026-02-25 10:51:42.118 | INFO     | modules.query.data_fetcher:_fetch_from_sina:288 - sina获取数据成功: 000002
+2026-02-25 10:51:42.124 | INFO     | modules.query.data_fetcher:get_daily_data:358 - 数据已缓存: D:\trae\trade\trade2.0\data\cache\000002_20240225_20260225.csv
+2026-02-25 10:51:42.124 | INFO     | modules.query.data_fetcher:get_daily_data:360 - 获取数据成功: 000002, 共 483 条记录, 数据源: sina
+2026-02-25 10:51:49.623 | INFO     | modules.query.data_fetcher:get_daily_data:329 - 从缓存加载数据: 000002
+2026-02-25 10:52:42.871 | INFO     | modules.query.data_fetcher:get_daily_data:329 - 从缓存加载数据: 000002

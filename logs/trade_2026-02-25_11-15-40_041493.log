@@ -1,0 +1,18 @@
+2026-02-25 11:15:41.204 | WARNING  | modules.trade.qmt_trader:_init_qmt:103 - QMT配置不完整，将使用模拟模式
+2026-02-25 11:15:41.382 | INFO     | ui.main_window:__init__:85 - 程序启动成功
+2026-02-25 11:15:41.490 | INFO     | __main__:main:36 - 程序启动
+2026-02-25 11:15:51.159 | INFO     | modules.query.data_fetcher:get_daily_data:329 - 从缓存加载数据: 000001
+2026-02-25 11:15:52.728 | INFO     | modules.query.data_fetcher:get_daily_data:329 - 从缓存加载数据: 000516
+2026-02-25 11:15:54.440 | INFO     | modules.query.data_fetcher:get_daily_data:329 - 从缓存加载数据: 000516
+2026-02-25 11:15:55.563 | INFO     | modules.query.data_fetcher:get_daily_data:329 - 从缓存加载数据: 000002
+2026-02-25 11:15:59.178 | INFO     | modules.query.data_fetcher:get_daily_data:329 - 从缓存加载数据: 000002
+2026-02-25 11:16:01.908 | INFO     | modules.query.data_fetcher:get_daily_data:329 - 从缓存加载数据: 000002
+2026-02-25 11:16:03.691 | INFO     | modules.query.data_fetcher:get_daily_data:329 - 从缓存加载数据: 000516
+2026-02-25 11:16:07.867 | INFO     | modules.query.data_fetcher:get_daily_data:329 - 从缓存加载数据: 000001
+2026-02-25 11:16:13.038 | INFO     | modules.query.data_fetcher:get_daily_data:329 - 从缓存加载数据: 000001
+2026-02-25 11:16:21.027 | INFO     | modules.query.data_fetcher:get_daily_data:329 - 从缓存加载数据: 000001
+2026-02-25 11:16:40.977 | INFO     | modules.query.data_fetcher:get_daily_data:329 - 从缓存加载数据: 000002
+2026-02-25 11:18:39.134 | INFO     | modules.query.data_fetcher:get_daily_data:329 - 从缓存加载数据: 000001
+2026-02-25 11:18:42.611 | INFO     | modules.query.data_fetcher:get_daily_data:329 - 从缓存加载数据: 000516
+2026-02-25 11:18:47.350 | INFO     | modules.query.data_fetcher:get_daily_data:329 - 从缓存加载数据: 000001
+2026-02-25 11:18:49.754 | INFO     | modules.query.data_fetcher:get_daily_data:329 - 从缓存加载数据: 000001

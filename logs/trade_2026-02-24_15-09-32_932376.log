@@ -1,0 +1,7 @@
+2026-02-24 15:09:34.120 | WARNING  | modules.trade.qmt_trader:_init_qmt:103 - QMT配置不完整，将使用模拟模式
+2026-02-24 15:09:34.301 | INFO     | ui.main_window:__init__:78 - 程序启动成功
+2026-02-24 15:09:34.363 | INFO     | __main__:main:35 - 程序启动
+2026-02-24 15:10:07.755 | INFO     | modules.query.data_fetcher:get_daily_data:157 - 从缓存加载数据: 000516
+2026-02-24 15:10:22.521 | INFO     | modules.query.data_fetcher:get_daily_data:157 - 从缓存加载数据: 000516
+2026-02-24 15:10:36.315 | INFO     | modules.query.data_fetcher:get_daily_data:181 - 数据已缓存: D:\trae\trade\trade2.0\data\cache\000516_20251024_20260224.csv
+2026-02-24 15:10:36.316 | INFO     | modules.query.data_fetcher:get_daily_data:183 - 获取数据成功: 000516, 共 80 条记录
