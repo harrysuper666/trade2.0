@@ -1,0 +1,5 @@
+2026-02-26 09:34:25.452 | INFO     | modules.query.tushare_source:_init_connection:21 - Tushare连接成功
+2026-02-26 09:34:25.466 | WARNING  | modules.trade.qmt_trader:_init_qmt:103 - QMT配置不完整，将使用模拟模式
+2026-02-26 09:34:25.707 | INFO     | modules.query.tushare_source:_init_connection:21 - Tushare连接成功
+2026-02-26 09:34:25.720 | INFO     | ui.main_window:__init__:88 - 程序启动成功
+2026-02-26 09:34:25.844 | INFO     | __main__:main:36 - 程序启动

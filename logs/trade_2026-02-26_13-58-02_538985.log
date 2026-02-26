@@ -1,0 +1,37 @@
+2026-02-26 13:58:05.396 | INFO     | modules.query.tushare_source:_init_connection:21 - Tushare连接成功
+2026-02-26 13:58:05.482 | INFO     | modules.query.data_fetcher:_init_baostock:133 - Baostock登录成功
+2026-02-26 13:58:05.482 | WARNING  | modules.trade.qmt_trader:_init_qmt:103 - QMT配置不完整，将使用模拟模式
+2026-02-26 13:58:06.011 | INFO     | modules.query.tushare_source:_init_connection:21 - Tushare连接成功
+2026-02-26 13:58:06.051 | INFO     | modules.query.data_fetcher:_init_baostock:133 - Baostock登录成功
+2026-02-26 13:58:06.081 | INFO     | ui.main_window:__init__:88 - 程序启动成功
+2026-02-26 13:58:06.331 | INFO     | __main__:main:36 - 程序启动
+2026-02-26 13:58:23.788 | INFO     | modules.query.data_fetcher:_fetch_from_sina:707 - sina获取数据成功: 515450
+2026-02-26 13:58:23.886 | INFO     | modules.query.data_fetcher:get_daily_data:781 - 获取数据成功: 515450, 共 725 条记录, 数据源: sina
+2026-02-26 13:58:23.888 | INFO     | modules.backtest.panel:_fetch_data_from_akshare:628 - 获取数据成功: 515450, 数据源: sina
+2026-02-26 13:58:23.979 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: a3f3d3be432478bfd21f9ec0ad053dfb
+2026-02-26 13:58:23.979 | INFO     | modules.backtest.panel:_fetch_benchmark_from_akshare:643 - 获取基准指数数据成功
+2026-02-26 13:58:54.268 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: 86b1e971faf119a65b5d0bc2d0e6d20a
+2026-02-26 13:58:54.269 | INFO     | modules.backtest.panel:_fetch_data_from_akshare:628 - 获取数据成功: 515450, 数据源: cache
+2026-02-26 13:58:54.270 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: a3f3d3be432478bfd21f9ec0ad053dfb
+2026-02-26 13:58:54.271 | INFO     | modules.backtest.panel:_fetch_benchmark_from_akshare:643 - 获取基准指数数据成功
+2026-02-26 13:59:22.989 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: 86b1e971faf119a65b5d0bc2d0e6d20a
+2026-02-26 13:59:22.989 | INFO     | modules.backtest.panel:_fetch_data_from_akshare:628 - 获取数据成功: 515450, 数据源: cache
+2026-02-26 13:59:22.993 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: a3f3d3be432478bfd21f9ec0ad053dfb
+2026-02-26 13:59:22.993 | INFO     | modules.backtest.panel:_fetch_benchmark_from_akshare:643 - 获取基准指数数据成功
+2026-02-26 13:59:39.940 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: 86b1e971faf119a65b5d0bc2d0e6d20a
+2026-02-26 13:59:39.942 | INFO     | modules.backtest.panel:_fetch_data_from_akshare:628 - 获取数据成功: 515450, 数据源: cache
+2026-02-26 13:59:39.945 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: a3f3d3be432478bfd21f9ec0ad053dfb
+2026-02-26 13:59:39.945 | INFO     | modules.backtest.panel:_fetch_benchmark_from_akshare:643 - 获取基准指数数据成功
+2026-02-26 14:01:07.492 | INFO     | modules.query.data_fetcher:_fetch_from_sina:707 - sina获取数据成功: 510500
+2026-02-26 14:01:07.499 | INFO     | modules.query.data_fetcher:get_daily_data:781 - 获取数据成功: 510500, 共 727 条记录, 数据源: sina
+2026-02-26 14:01:07.500 | INFO     | modules.backtest.panel:_fetch_data_from_akshare:628 - 获取数据成功: 510500, 数据源: sina
+2026-02-26 14:01:07.503 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: 3d2a81ece92b28b94bb4cf9e21c1100d
+2026-02-26 14:01:07.504 | INFO     | modules.backtest.panel:_fetch_benchmark_from_akshare:643 - 获取基准指数数据成功
+2026-02-26 14:01:24.928 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: 37bbbd88abfacea5a1dca536a406d237
+2026-02-26 14:01:24.928 | INFO     | modules.backtest.panel:_fetch_data_from_akshare:628 - 获取数据成功: 510500, 数据源: cache
+2026-02-26 14:01:24.931 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: 3d2a81ece92b28b94bb4cf9e21c1100d
+2026-02-26 14:01:24.932 | INFO     | modules.backtest.panel:_fetch_benchmark_from_akshare:643 - 获取基准指数数据成功
+2026-02-26 14:02:50.065 | INFO     | modules.query.data_fetcher:_fetch_from_sina:707 - sina获取数据成功: 510360
+2026-02-26 14:02:50.071 | INFO     | modules.query.data_fetcher:get_daily_data:781 - 获取数据成功: 510360, 共 242 条记录, 数据源: sina
+2026-02-26 14:02:50.085 | INFO     | modules.data.data_manager:add_search_history:115 - 添加搜索历史: 510360 ETF510360
+2026-02-26 14:03:11.122 | INFO     | modules.data.data_manager:add_favorite:138 - 添加收藏: 510360 ETF510360

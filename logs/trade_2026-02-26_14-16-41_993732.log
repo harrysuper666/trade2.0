@@ -1,0 +1,42 @@
+2026-02-26 14:16:45.168 | INFO     | modules.query.tushare_source:_init_connection:21 - Tushare连接成功
+2026-02-26 14:16:45.370 | INFO     | modules.query.data_fetcher:_init_baostock:133 - Baostock登录成功
+2026-02-26 14:16:45.372 | WARNING  | modules.trade.qmt_trader:_init_qmt:103 - QMT配置不完整，将使用模拟模式
+2026-02-26 14:16:45.935 | INFO     | modules.query.tushare_source:_init_connection:21 - Tushare连接成功
+2026-02-26 14:16:45.957 | INFO     | modules.query.data_fetcher:_init_baostock:133 - Baostock登录成功
+2026-02-26 14:16:46.041 | INFO     | ui.main_window:__init__:88 - 程序启动成功
+2026-02-26 14:16:46.357 | INFO     | __main__:main:36 - 程序启动
+2026-02-26 14:17:07.566 | INFO     | modules.query.data_fetcher:_fetch_from_sina:746 - sina获取数据成功: 512880
+2026-02-26 14:17:07.665 | INFO     | modules.query.data_fetcher:get_daily_data:820 - 获取数据成功: 512880, 共 484 条记录, 数据源: sina
+2026-02-26 14:17:07.688 | INFO     | modules.data.data_manager:add_search_history:115 - 添加搜索历史: 512880 证券ETF国泰
+2026-02-26 14:17:43.520 | INFO     | modules.query.data_fetcher:_fetch_from_sina:746 - sina获取数据成功: 159949
+2026-02-26 14:17:43.539 | INFO     | modules.query.data_fetcher:get_daily_data:820 - 获取数据成功: 159949, 共 725 条记录, 数据源: sina
+2026-02-26 14:17:43.539 | INFO     | modules.backtest.panel:_fetch_data_from_akshare:767 - 获取数据成功: 159949, 数据源: sina
+2026-02-26 14:17:43.652 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: a3f3d3be432478bfd21f9ec0ad053dfb
+2026-02-26 14:17:43.653 | INFO     | modules.backtest.panel:_fetch_benchmark_from_akshare:782 - 获取基准指数数据成功
+2026-02-26 14:17:49.840 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: 3bda193bee8958948f22ae9a2abe32bd
+2026-02-26 14:17:49.842 | INFO     | modules.backtest.panel:_fetch_data_from_akshare:767 - 获取数据成功: 159949, 数据源: cache
+2026-02-26 14:17:49.844 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: a3f3d3be432478bfd21f9ec0ad053dfb
+2026-02-26 14:17:49.845 | INFO     | modules.backtest.panel:_fetch_benchmark_from_akshare:782 - 获取基准指数数据成功
+2026-02-26 14:17:54.937 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: 3bda193bee8958948f22ae9a2abe32bd
+2026-02-26 14:17:54.937 | INFO     | modules.backtest.panel:_fetch_data_from_akshare:767 - 获取数据成功: 159949, 数据源: cache
+2026-02-26 14:17:54.939 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: a3f3d3be432478bfd21f9ec0ad053dfb
+2026-02-26 14:17:54.939 | INFO     | modules.backtest.panel:_fetch_benchmark_from_akshare:782 - 获取基准指数数据成功
+2026-02-26 14:18:06.403 | INFO     | modules.query.data_fetcher:_fetch_from_sina:746 - sina获取数据成功: 159949
+2026-02-26 14:18:06.411 | INFO     | modules.query.data_fetcher:get_daily_data:820 - 获取数据成功: 159949, 共 727 条记录, 数据源: sina
+2026-02-26 14:18:06.411 | INFO     | modules.backtest.panel:_fetch_data_from_akshare:767 - 获取数据成功: 159949, 数据源: sina
+2026-02-26 14:18:06.414 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: 3d2a81ece92b28b94bb4cf9e21c1100d
+2026-02-26 14:18:06.414 | INFO     | modules.backtest.panel:_fetch_benchmark_from_akshare:782 - 获取基准指数数据成功
+2026-02-26 14:18:59.895 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: 9071be80fec552716bcfbde2bc3a7b2f
+2026-02-26 14:18:59.895 | INFO     | modules.backtest.panel:_fetch_data_from_akshare:767 - 获取数据成功: 159949, 数据源: cache
+2026-02-26 14:18:59.897 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: 3d2a81ece92b28b94bb4cf9e21c1100d
+2026-02-26 14:18:59.899 | INFO     | modules.backtest.panel:_fetch_benchmark_from_akshare:782 - 获取基准指数数据成功
+2026-02-26 14:19:10.539 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: 7f02e2548f2ba81500a86345e20c446b
+2026-02-26 14:19:10.539 | INFO     | modules.backtest.panel:_fetch_data_from_akshare:767 - 获取数据成功: 510300, 数据源: cache
+2026-02-26 14:19:10.541 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: 3d2a81ece92b28b94bb4cf9e21c1100d
+2026-02-26 14:19:10.541 | INFO     | modules.backtest.panel:_fetch_benchmark_from_akshare:782 - 获取基准指数数据成功
+2026-02-26 14:19:38.356 | INFO     | modules.data.data_manager:add_favorite:138 - 添加收藏: 512880 证券ETF国泰
+2026-02-26 14:19:43.108 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: e199654ef3e6e33ba579cd89aa055cdb
+2026-02-26 14:19:43.109 | INFO     | modules.data.data_manager:add_search_history:115 - 添加搜索历史: 512880 证券ETF国泰
+2026-02-26 14:20:02.633 | INFO     | modules.query.data_fetcher:_fetch_from_sina:746 - sina获取数据成功: 510360
+2026-02-26 14:20:02.649 | INFO     | modules.query.data_fetcher:get_daily_data:820 - 获取数据成功: 510360, 共 484 条记录, 数据源: sina
+2026-02-26 14:20:02.652 | INFO     | modules.data.data_manager:add_search_history:115 - 添加搜索历史: 510360 ETF510360

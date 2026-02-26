@@ -1,0 +1,27 @@
+2026-02-26 13:47:00.776 | INFO     | modules.query.tushare_source:_init_connection:21 - Tushare连接成功
+2026-02-26 13:47:00.803 | INFO     | modules.query.data_fetcher:_init_baostock:111 - Baostock登录成功
+2026-02-26 13:47:00.803 | WARNING  | modules.trade.qmt_trader:_init_qmt:103 - QMT配置不完整，将使用模拟模式
+2026-02-26 13:47:01.185 | INFO     | modules.query.tushare_source:_init_connection:21 - Tushare连接成功
+2026-02-26 13:47:01.356 | INFO     | modules.query.data_fetcher:_init_baostock:111 - Baostock登录成功
+2026-02-26 13:47:01.502 | INFO     | ui.main_window:__init__:88 - 程序启动成功
+2026-02-26 13:47:01.789 | INFO     | __main__:main:36 - 程序启动
+2026-02-26 13:47:06.792 | INFO     | modules.query.data_fetcher:_fetch_from_sina:685 - sina获取数据成功: 002371
+2026-02-26 13:47:06.903 | INFO     | modules.query.data_fetcher:get_daily_data:759 - 获取数据成功: 002371, 共 484 条记录, 数据源: sina
+2026-02-26 13:47:06.923 | INFO     | modules.data.data_manager:add_search_history:115 - 添加搜索历史: 002371 北方华创
+2026-02-26 13:47:12.220 | INFO     | modules.query.data_fetcher:_fetch_from_sina:685 - sina获取数据成功: 510300
+2026-02-26 13:47:12.231 | INFO     | modules.query.data_fetcher:get_daily_data:759 - 获取数据成功: 510300, 共 484 条记录, 数据源: sina
+2026-02-26 13:47:12.234 | INFO     | modules.data.data_manager:add_search_history:115 - 添加搜索历史: 510300 沪深300ETF
+2026-02-26 13:47:25.307 | INFO     | modules.query.data_fetcher:_fetch_from_sina:685 - sina获取数据成功: 510300
+2026-02-26 13:47:25.326 | INFO     | modules.query.data_fetcher:get_daily_data:759 - 获取数据成功: 510300, 共 725 条记录, 数据源: sina
+2026-02-26 13:47:25.326 | INFO     | modules.backtest.panel:_fetch_data_from_akshare:613 - 获取数据成功: 510300, 数据源: sina
+2026-02-26 13:47:29.729 | INFO     | modules.query.data_fetcher:get_daily_data:768 - 数据源 sina 失败，尝试下一个数据源...
+2026-02-26 13:47:31.831 | INFO     | modules.query.data_fetcher:_fetch_from_akshare_sina:553 - akshare_sina获取指数数据成功: 000300
+2026-02-26 13:47:31.837 | INFO     | modules.query.data_fetcher:get_daily_data:759 - 获取数据成功: 000300, 共 1456 条记录, 数据源: akshare_sina
+2026-02-26 13:47:31.838 | INFO     | modules.backtest.panel:_fetch_benchmark_from_akshare:628 - 获取基准指数数据成功
+2026-02-26 13:48:02.386 | INFO     | modules.query.data_fetcher:_fetch_from_sina:685 - sina获取数据成功: 510300
+2026-02-26 13:48:02.395 | INFO     | modules.query.data_fetcher:get_daily_data:759 - 获取数据成功: 510300, 共 727 条记录, 数据源: sina
+2026-02-26 13:48:02.395 | INFO     | modules.backtest.panel:_fetch_data_from_akshare:613 - 获取数据成功: 510300, 数据源: sina
+2026-02-26 13:48:06.778 | INFO     | modules.query.data_fetcher:get_daily_data:768 - 数据源 sina 失败，尝试下一个数据源...
+2026-02-26 13:48:08.641 | INFO     | modules.query.data_fetcher:_fetch_from_akshare_sina:553 - akshare_sina获取指数数据成功: 000300
+2026-02-26 13:48:08.649 | INFO     | modules.query.data_fetcher:get_daily_data:759 - 获取数据成功: 000300, 共 727 条记录, 数据源: akshare_sina
+2026-02-26 13:48:08.650 | INFO     | modules.backtest.panel:_fetch_benchmark_from_akshare:628 - 获取基准指数数据成功

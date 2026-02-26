@@ -1,0 +1,40 @@
+2026-02-26 13:19:20.207 | INFO     | modules.query.tushare_source:_init_connection:21 - Tushare连接成功
+2026-02-26 13:19:20.254 | INFO     | modules.query.data_fetcher:_init_baostock:111 - Baostock登录成功
+2026-02-26 13:19:20.254 | WARNING  | modules.trade.qmt_trader:_init_qmt:103 - QMT配置不完整，将使用模拟模式
+2026-02-26 13:19:20.461 | INFO     | modules.query.tushare_source:_init_connection:21 - Tushare连接成功
+2026-02-26 13:19:20.488 | INFO     | modules.query.data_fetcher:_init_baostock:111 - Baostock登录成功
+2026-02-26 13:19:20.512 | INFO     | ui.main_window:__init__:88 - 程序启动成功
+2026-02-26 13:19:20.631 | INFO     | __main__:main:36 - 程序启动
+2026-02-26 13:19:27.897 | WARNING  | modules.query.data_fetcher:_fetch_from_eastmoney_rt:376 - eastmoney_rt获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-02-26 13:19:29.407 | WARNING  | modules.query.data_fetcher:_fetch_from_eastmoney_rt:376 - eastmoney_rt获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-02-26 13:19:30.913 | WARNING  | modules.query.data_fetcher:_fetch_from_eastmoney_rt:376 - eastmoney_rt获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-02-26 13:19:30.915 | INFO     | modules.query.data_fetcher:get_daily_data:731 - 数据源 eastmoney_rt 失败，尝试下一个数据源...
+2026-02-26 13:19:32.357 | WARNING  | modules.query.data_fetcher:_fetch_from_tushare_old:403 - tushare_old获取失败: 'DataFrame' object has no attribute 'append'
+2026-02-26 13:19:33.858 | WARNING  | modules.query.data_fetcher:_fetch_from_tushare_old:403 - tushare_old获取失败: 'DataFrame' object has no attribute 'append'
+2026-02-26 13:19:35.358 | WARNING  | modules.query.data_fetcher:_fetch_from_tushare_old:403 - tushare_old获取失败: 'DataFrame' object has no attribute 'append'
+2026-02-26 13:19:35.360 | INFO     | modules.query.data_fetcher:get_daily_data:731 - 数据源 tushare_old 失败，尝试下一个数据源...
+2026-02-26 13:19:36.860 | WARNING  | modules.query.data_fetcher:_fetch_from_baostock:432 - baostock返回None: sh.688981
+2026-02-26 13:19:38.360 | WARNING  | modules.query.data_fetcher:_fetch_from_baostock:432 - baostock返回None: sh.688981
+2026-02-26 13:19:39.862 | WARNING  | modules.query.data_fetcher:_fetch_from_baostock:432 - baostock返回None: sh.688981
+2026-02-26 13:19:39.862 | INFO     | modules.query.data_fetcher:get_daily_data:731 - 数据源 baostock 失败，尝试下一个数据源...
+2026-02-26 13:19:41.491 | ERROR    | modules.query.tushare_source:get_stock_daily:70 - Tushare获取股票日线失败 688981.SH: 抱歉，您没有接口访问权限，权限的具体详情访问：https://tushare.pro/document/1?doc_id=108。
+2026-02-26 13:19:42.983 | ERROR    | modules.query.tushare_source:get_stock_daily:70 - Tushare获取股票日线失败 688981.SH: 抱歉，您没有接口访问权限，权限的具体详情访问：https://tushare.pro/document/1?doc_id=108。
+2026-02-26 13:19:44.480 | ERROR    | modules.query.tushare_source:get_stock_daily:70 - Tushare获取股票日线失败 688981.SH: 抱歉，您没有接口访问权限，权限的具体详情访问：https://tushare.pro/document/1?doc_id=108。
+2026-02-26 13:19:44.480 | INFO     | modules.query.data_fetcher:get_daily_data:731 - 数据源 tushare 失败，尝试下一个数据源...
+2026-02-26 13:19:46.250 | WARNING  | modules.query.data_fetcher:_fetch_from_akshare_em:496 - akshare_em获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-02-26 13:19:47.753 | WARNING  | modules.query.data_fetcher:_fetch_from_akshare_em:496 - akshare_em获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-02-26 13:19:49.311 | WARNING  | modules.query.data_fetcher:_fetch_from_akshare_em:496 - akshare_em获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-02-26 13:19:49.312 | INFO     | modules.query.data_fetcher:get_daily_data:731 - 数据源 akshare_em 失败，尝试下一个数据源...
+2026-02-26 13:19:53.370 | INFO     | modules.query.data_fetcher:get_daily_data:731 - 数据源 akshare_sina 失败，尝试下一个数据源...
+2026-02-26 13:19:54.902 | WARNING  | modules.query.data_fetcher:_fetch_from_eastmoney:602 - eastmoney获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-02-26 13:19:56.402 | WARNING  | modules.query.data_fetcher:_fetch_from_eastmoney:602 - eastmoney获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-02-26 13:19:57.943 | WARNING  | modules.query.data_fetcher:_fetch_from_eastmoney:602 - eastmoney获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-02-26 13:19:57.943 | INFO     | modules.query.data_fetcher:get_daily_data:731 - 数据源 eastmoney 失败，尝试下一个数据源...
+2026-02-26 13:19:59.576 | INFO     | modules.query.data_fetcher:_fetch_from_sina:648 - sina获取数据成功: 688981
+2026-02-26 13:19:59.588 | WARNING  | modules.query.data_fetcher:_save_to_cache:90 - 缓存保存失败: Unable to find a usable engine; tried using: 'pyarrow', 'fastparquet'.
+A suitable version of pyarrow or fastparquet is required for parquet support.
+Trying to import the above resulted in these errors:
+ - `Import pyarrow` failed. pyarrow is required for parquet support. Use pip or conda to install the pyarrow package.
+ - `Import fastparquet` failed. fastparquet is required for parquet support. Use pip or conda to install the fastparquet package.
+2026-02-26 13:19:59.588 | INFO     | modules.query.data_fetcher:get_daily_data:722 - 获取数据成功: 688981, 共 478 条记录, 数据源: sina
+2026-02-26 13:19:59.625 | INFO     | modules.data.data_manager:add_search_history:115 - 添加搜索历史: 688981 中芯国际

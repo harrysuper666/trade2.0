@@ -1,0 +1,90 @@
+2026-02-26 09:35:34.260 | INFO     | modules.query.tushare_source:_init_connection:21 - Tushare连接成功
+2026-02-26 09:35:34.262 | WARNING  | modules.trade.qmt_trader:_init_qmt:103 - QMT配置不完整，将使用模拟模式
+2026-02-26 09:35:34.484 | INFO     | modules.query.tushare_source:_init_connection:21 - Tushare连接成功
+2026-02-26 09:35:34.498 | INFO     | ui.main_window:__init__:88 - 程序启动成功
+2026-02-26 09:35:34.610 | INFO     | __main__:main:36 - 程序启动
+2026-02-26 09:35:43.257 | ERROR    | modules.query.tushare_source:get_fund_daily:134 - Tushare获取ETF日线失败 510300.SH: 抱歉，您没有接口访问权限，权限的具体详情访问：https://tushare.pro/document/1?doc_id=108。
+2026-02-26 09:35:43.369 | ERROR    | modules.query.tushare_source:get_fund_daily:134 - Tushare获取ETF日线失败 510300.SH: 抱歉，您没有接口访问权限，权限的具体详情访问：https://tushare.pro/document/1?doc_id=108。
+2026-02-26 09:35:43.487 | ERROR    | modules.query.tushare_source:get_fund_daily:134 - Tushare获取ETF日线失败 510300.SH: 抱歉，您没有接口访问权限，权限的具体详情访问：https://tushare.pro/document/1?doc_id=108。
+2026-02-26 09:35:43.487 | INFO     | modules.query.data_fetcher:get_daily_data:456 - 数据源 tushare 失败，尝试下一个数据源...
+2026-02-26 09:35:43.955 | WARNING  | modules.query.data_fetcher:_fetch_from_akshare_em:208 - akshare_em获取ETF失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-02-26 09:35:44.315 | WARNING  | modules.query.data_fetcher:_fetch_from_akshare_em:227 - akshare_em获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-02-26 09:35:44.682 | WARNING  | modules.query.data_fetcher:_fetch_from_akshare_em:208 - akshare_em获取ETF失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-02-26 09:35:45.539 | WARNING  | modules.query.data_fetcher:_fetch_from_akshare_em:208 - akshare_em获取ETF失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-02-26 09:35:45.896 | WARNING  | modules.query.data_fetcher:_fetch_from_akshare_em:227 - akshare_em获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-02-26 09:35:45.896 | INFO     | modules.query.data_fetcher:get_daily_data:456 - 数据源 akshare_em 失败，尝试下一个数据源...
+2026-02-26 09:35:47.130 | INFO     | modules.query.data_fetcher:get_daily_data:456 - 数据源 akshare_sina 失败，尝试下一个数据源...
+2026-02-26 09:35:47.159 | WARNING  | modules.query.data_fetcher:_fetch_from_eastmoney:329 - eastmoney获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-02-26 09:35:47.206 | WARNING  | modules.query.data_fetcher:_fetch_from_eastmoney:329 - eastmoney获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-02-26 09:35:47.257 | WARNING  | modules.query.data_fetcher:_fetch_from_eastmoney:329 - eastmoney获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-02-26 09:35:47.257 | INFO     | modules.query.data_fetcher:get_daily_data:456 - 数据源 eastmoney 失败，尝试下一个数据源...
+2026-02-26 09:35:47.469 | INFO     | modules.query.data_fetcher:get_daily_data:456 - 数据源 sina 失败，尝试下一个数据源...
+2026-02-26 09:35:47.469 | ERROR    | modules.query.data_fetcher:get_daily_data:479 - 无法获取数据: 510300，所有数据源失败且无可用缓存
+2026-02-26 09:35:47.470 | WARNING  | modules.backtest.panel:_fetch_data_from_akshare:487 - 获取数据失败: 510300.SH
+2026-02-26 09:35:57.070 | INFO     | modules.query.data_fetcher:get_daily_data:416 - 从缓存加载数据: 000001
+2026-02-26 09:35:57.070 | INFO     | modules.backtest.panel:_fetch_data_from_akshare:484 - 获取数据成功: 000001.SZ, 数据源: None
+2026-02-26 09:35:57.198 | ERROR    | modules.query.tushare_source:get_stock_daily:70 - Tushare获取股票日线失败 000300.SZ: 抱歉，您没有接口访问权限，权限的具体详情访问：https://tushare.pro/document/1?doc_id=108。
+2026-02-26 09:35:57.318 | ERROR    | modules.query.tushare_source:get_stock_daily:70 - Tushare获取股票日线失败 000300.SZ: 抱歉，您没有接口访问权限，权限的具体详情访问：https://tushare.pro/document/1?doc_id=108。
+2026-02-26 09:35:57.443 | ERROR    | modules.query.tushare_source:get_stock_daily:70 - Tushare获取股票日线失败 000300.SZ: 抱歉，您没有接口访问权限，权限的具体详情访问：https://tushare.pro/document/1?doc_id=108。
+2026-02-26 09:35:57.445 | INFO     | modules.query.data_fetcher:get_daily_data:456 - 数据源 tushare 失败，尝试下一个数据源...
+2026-02-26 09:35:57.795 | WARNING  | modules.query.data_fetcher:_fetch_from_akshare_em:227 - akshare_em获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-02-26 09:35:58.132 | WARNING  | modules.query.data_fetcher:_fetch_from_akshare_em:227 - akshare_em获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-02-26 09:35:58.465 | WARNING  | modules.query.data_fetcher:_fetch_from_akshare_em:227 - akshare_em获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-02-26 09:35:58.465 | INFO     | modules.query.data_fetcher:get_daily_data:456 - 数据源 akshare_em 失败，尝试下一个数据源...
+2026-02-26 09:35:58.465 | INFO     | modules.query.data_fetcher:get_daily_data:456 - 数据源 akshare_sina 失败，尝试下一个数据源...
+2026-02-26 09:35:58.466 | INFO     | modules.query.data_fetcher:get_daily_data:431 - 跳过数据源 eastmoney（失败次数过多）
+2026-02-26 09:35:58.691 | INFO     | modules.query.data_fetcher:get_daily_data:456 - 数据源 sina 失败，尝试下一个数据源...
+2026-02-26 09:35:58.694 | ERROR    | modules.query.data_fetcher:get_daily_data:479 - 无法获取数据: 000300，所有数据源失败且无可用缓存
+2026-02-26 09:37:04.437 | ERROR    | modules.query.tushare_source:get_stock_daily:70 - Tushare获取股票日线失败 600036.SH: 抱歉，您没有接口访问权限，权限的具体详情访问：https://tushare.pro/document/1?doc_id=108。
+2026-02-26 09:37:04.567 | ERROR    | modules.query.tushare_source:get_stock_daily:70 - Tushare获取股票日线失败 600036.SH: 抱歉，您没有接口访问权限，权限的具体详情访问：https://tushare.pro/document/1?doc_id=108。
+2026-02-26 09:37:04.706 | ERROR    | modules.query.tushare_source:get_stock_daily:70 - Tushare获取股票日线失败 600036.SH: 抱歉，您没有接口访问权限，权限的具体详情访问：https://tushare.pro/document/1?doc_id=108。
+2026-02-26 09:37:04.706 | INFO     | modules.query.data_fetcher:get_daily_data:456 - 数据源 tushare 失败，尝试下一个数据源...
+2026-02-26 09:37:04.706 | INFO     | modules.query.data_fetcher:get_daily_data:431 - 跳过数据源 akshare_em（失败次数过多）
+2026-02-26 09:37:04.706 | INFO     | modules.query.data_fetcher:get_daily_data:456 - 数据源 akshare_sina 失败，尝试下一个数据源...
+2026-02-26 09:37:04.706 | INFO     | modules.query.data_fetcher:get_daily_data:431 - 跳过数据源 eastmoney（失败次数过多）
+2026-02-26 09:37:04.947 | INFO     | modules.query.data_fetcher:_fetch_from_sina:375 - sina获取数据成功: 600036
+2026-02-26 09:37:04.953 | INFO     | modules.query.data_fetcher:get_daily_data:446 - 数据已缓存: D:\trae\trade\trade2.0\data\cache\600036_20190101_20241231.csv
+2026-02-26 09:37:04.953 | INFO     | modules.query.data_fetcher:get_daily_data:448 - 获取数据成功: 600036, 共 725 条记录, 数据源: sina
+2026-02-26 09:37:04.953 | INFO     | modules.backtest.panel:_fetch_data_from_akshare:484 - 获取数据成功: 600036.SH, 数据源: sina
+2026-02-26 09:37:05.081 | ERROR    | modules.query.tushare_source:get_stock_daily:70 - Tushare获取股票日线失败 000300.SZ: 抱歉，您没有接口访问权限，权限的具体详情访问：https://tushare.pro/document/1?doc_id=108。
+2026-02-26 09:37:05.191 | ERROR    | modules.query.tushare_source:get_stock_daily:70 - Tushare获取股票日线失败 000300.SZ: 抱歉，您没有接口访问权限，权限的具体详情访问：https://tushare.pro/document/1?doc_id=108。
+2026-02-26 09:37:05.294 | ERROR    | modules.query.tushare_source:get_stock_daily:70 - Tushare获取股票日线失败 000300.SZ: 抱歉，您没有接口访问权限，权限的具体详情访问：https://tushare.pro/document/1?doc_id=108。
+2026-02-26 09:37:05.295 | INFO     | modules.query.data_fetcher:get_daily_data:456 - 数据源 tushare 失败，尝试下一个数据源...
+2026-02-26 09:37:05.296 | INFO     | modules.query.data_fetcher:get_daily_data:431 - 跳过数据源 akshare_em（失败次数过多）
+2026-02-26 09:37:05.296 | INFO     | modules.query.data_fetcher:get_daily_data:456 - 数据源 akshare_sina 失败，尝试下一个数据源...
+2026-02-26 09:37:05.296 | INFO     | modules.query.data_fetcher:get_daily_data:431 - 跳过数据源 eastmoney（失败次数过多）
+2026-02-26 09:37:05.504 | INFO     | modules.query.data_fetcher:get_daily_data:456 - 数据源 sina 失败，尝试下一个数据源...
+2026-02-26 09:37:05.508 | ERROR    | modules.query.data_fetcher:get_daily_data:479 - 无法获取数据: 000300，所有数据源失败且无可用缓存
+2026-02-26 09:37:27.069 | ERROR    | modules.query.tushare_source:get_fund_daily:134 - Tushare获取ETF日线失败 510300.SH: 抱歉，您没有接口访问权限，权限的具体详情访问：https://tushare.pro/document/1?doc_id=108。
+2026-02-26 09:37:27.179 | ERROR    | modules.query.tushare_source:get_fund_daily:134 - Tushare获取ETF日线失败 510300.SH: 抱歉，您没有接口访问权限，权限的具体详情访问：https://tushare.pro/document/1?doc_id=108。
+2026-02-26 09:37:27.327 | ERROR    | modules.query.tushare_source:get_fund_daily:134 - Tushare获取ETF日线失败 510300.SH: 抱歉，您没有接口访问权限，权限的具体详情访问：https://tushare.pro/document/1?doc_id=108。
+2026-02-26 09:37:27.329 | INFO     | modules.query.data_fetcher:get_daily_data:456 - 数据源 tushare 失败，尝试下一个数据源...
+2026-02-26 09:37:27.329 | INFO     | modules.query.data_fetcher:get_daily_data:431 - 跳过数据源 akshare_em（失败次数过多）
+2026-02-26 09:37:28.556 | INFO     | modules.query.data_fetcher:get_daily_data:456 - 数据源 akshare_sina 失败，尝试下一个数据源...
+2026-02-26 09:37:28.558 | INFO     | modules.query.data_fetcher:get_daily_data:431 - 跳过数据源 eastmoney（失败次数过多）
+2026-02-26 09:37:28.774 | INFO     | modules.query.data_fetcher:get_daily_data:456 - 数据源 sina 失败，尝试下一个数据源...
+2026-02-26 09:37:28.778 | ERROR    | modules.query.data_fetcher:get_daily_data:479 - 无法获取数据: 510300，所有数据源失败且无可用缓存
+2026-02-26 09:37:28.778 | WARNING  | modules.backtest.panel:_fetch_data_from_akshare:487 - 获取数据失败: 510300.SH
+2026-02-26 09:37:34.160 | INFO     | modules.query.data_fetcher:get_daily_data:416 - 从缓存加载数据: 000001
+2026-02-26 09:37:34.160 | INFO     | modules.backtest.panel:_fetch_data_from_akshare:484 - 获取数据成功: 000001.SH, 数据源: sina
+2026-02-26 09:37:34.281 | ERROR    | modules.query.tushare_source:get_stock_daily:70 - Tushare获取股票日线失败 000300.SZ: 抱歉，您没有接口访问权限，权限的具体详情访问：https://tushare.pro/document/1?doc_id=108。
+2026-02-26 09:37:34.415 | ERROR    | modules.query.tushare_source:get_stock_daily:70 - Tushare获取股票日线失败 000300.SZ: 抱歉，您没有接口访问权限，权限的具体详情访问：https://tushare.pro/document/1?doc_id=108。
+2026-02-26 09:37:34.525 | ERROR    | modules.query.tushare_source:get_stock_daily:70 - Tushare获取股票日线失败 000300.SZ: 抱歉，您没有接口访问权限，权限的具体详情访问：https://tushare.pro/document/1?doc_id=108。
+2026-02-26 09:37:34.527 | INFO     | modules.query.data_fetcher:get_daily_data:456 - 数据源 tushare 失败，尝试下一个数据源...
+2026-02-26 09:37:34.527 | INFO     | modules.query.data_fetcher:get_daily_data:431 - 跳过数据源 akshare_em（失败次数过多）
+2026-02-26 09:37:34.528 | INFO     | modules.query.data_fetcher:get_daily_data:456 - 数据源 akshare_sina 失败，尝试下一个数据源...
+2026-02-26 09:37:34.528 | INFO     | modules.query.data_fetcher:get_daily_data:431 - 跳过数据源 eastmoney（失败次数过多）
+2026-02-26 09:37:34.763 | INFO     | modules.query.data_fetcher:get_daily_data:456 - 数据源 sina 失败，尝试下一个数据源...
+2026-02-26 09:37:34.765 | ERROR    | modules.query.data_fetcher:get_daily_data:479 - 无法获取数据: 000300，所有数据源失败且无可用缓存
+2026-02-26 09:37:39.940 | ERROR    | modules.query.tushare_source:get_stock_daily:70 - Tushare获取股票日线失败 000300.SZ: 抱歉，您没有接口访问权限，权限的具体详情访问：https://tushare.pro/document/1?doc_id=108。
+2026-02-26 09:37:40.069 | ERROR    | modules.query.tushare_source:get_stock_daily:70 - Tushare获取股票日线失败 000300.SZ: 抱歉，您没有接口访问权限，权限的具体详情访问：https://tushare.pro/document/1?doc_id=108。
+2026-02-26 09:37:40.189 | ERROR    | modules.query.tushare_source:get_stock_daily:70 - Tushare获取股票日线失败 000300.SZ: 抱歉，您没有接口访问权限，权限的具体详情访问：https://tushare.pro/document/1?doc_id=108。
+2026-02-26 09:37:40.190 | INFO     | modules.query.data_fetcher:get_daily_data:456 - 数据源 tushare 失败，尝试下一个数据源...
+2026-02-26 09:37:40.190 | INFO     | modules.query.data_fetcher:get_daily_data:431 - 跳过数据源 akshare_em（失败次数过多）
+2026-02-26 09:37:40.192 | INFO     | modules.query.data_fetcher:get_daily_data:456 - 数据源 akshare_sina 失败，尝试下一个数据源...
+2026-02-26 09:37:40.192 | INFO     | modules.query.data_fetcher:get_daily_data:431 - 跳过数据源 eastmoney（失败次数过多）
+2026-02-26 09:37:40.448 | INFO     | modules.query.data_fetcher:get_daily_data:456 - 数据源 sina 失败，尝试下一个数据源...
+2026-02-26 09:37:40.450 | ERROR    | modules.query.data_fetcher:get_daily_data:479 - 无法获取数据: 000300，所有数据源失败且无可用缓存
+2026-02-26 09:37:40.450 | WARNING  | modules.backtest.panel:_fetch_data_from_akshare:487 - 获取数据失败: 000300.SH
+2026-02-26 09:37:49.931 | ERROR    | modules.query.data_fetcher:get_daily_data:402 - 无法识别股票: AAPL
+2026-02-26 09:37:49.931 | WARNING  | modules.backtest.panel:_fetch_data_from_akshare:487 - 获取数据失败: AAPL

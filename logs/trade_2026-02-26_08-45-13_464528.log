@@ -1,0 +1,4 @@
+2026-02-26 08:45:14.988 | INFO     | modules.query.tushare_source:_init_connection:21 - Tushare连接成功
+2026-02-26 08:45:14.988 | WARNING  | modules.trade.qmt_trader:_init_qmt:103 - QMT配置不完整，将使用模拟模式
+2026-02-26 08:45:15.526 | INFO     | modules.query.tushare_source:_init_connection:21 - Tushare连接成功
+2026-02-26 08:45:15.530 | ERROR    | __main__:main:40 - 程序异常退出: addWidget(self, a0: Optional[QWidget], stretch: int = 0, alignment: Union[Qt.Alignment, Qt.AlignmentFlag] = Qt.Alignment()): argument 1 has unexpected type 'ChartCanvas'

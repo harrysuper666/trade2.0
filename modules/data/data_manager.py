@@ -159,6 +159,47 @@ class DataManager:
                 return True
         return False
     
+    def save_signal_history(self, code: str, signal: str, ai_score: float, price: float = 0):
+        """保存信号历史记录"""
+        history_file = os.path.join(self.data_dir, f"signal_history_{code}.json")
+        history = self._load_json(history_file) or []
+        
+        today = datetime.now().strftime("%Y-%m-%d")
+        
+        for item in history:
+            if item.get("date") == today:
+                item["signal"] = signal
+                item["ai_score"] = ai_score
+                item["price"] = price
+                item["update_time"] = datetime.now().strftime("%H:%M:%S")
+                self._save_json(history_file, history)
+                return
+        
+        history.append({
+            "date": today,
+            "signal": signal,
+            "ai_score": ai_score,
+            "price": price,
+            "update_time": datetime.now().strftime("%H:%M:%S")
+        })
+        
+        history = sorted(history, key=lambda x: x["date"])
+        
+        if len(history) > 365:
+            history = history[-365:]
+        
+        self._save_json(history_file, history)
+        logger.debug(f"保存信号历史: {code} {today} {signal} {ai_score}")
+    
+    def get_signal_history(self, code: str, days: int = 60) -> List[Dict]:
+        """获取信号历史记录"""
+        history_file = os.path.join(self.data_dir, f"signal_history_{code}.json")
+        history = self._load_json(history_file) or []
+        
+        if len(history) > days:
+            return history[-days:]
+        return history
+    
     def get_sector_leaders(self) -> List[Dict]:
         return self._load_json(self.sector_leaders_file) or []
     

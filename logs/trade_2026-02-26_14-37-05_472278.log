@@ -1,0 +1,98 @@
+2026-02-26 14:37:06.739 | INFO     | modules.query.tushare_source:_init_connection:21 - Tushare连接成功
+2026-02-26 14:37:07.161 | INFO     | modules.query.data_fetcher:_init_baostock:133 - Baostock登录成功
+2026-02-26 14:37:07.161 | WARNING  | modules.trade.qmt_trader:_init_qmt:103 - QMT配置不完整，将使用模拟模式
+2026-02-26 14:37:07.419 | INFO     | modules.query.tushare_source:_init_connection:21 - Tushare连接成功
+2026-02-26 14:37:07.656 | INFO     | modules.query.data_fetcher:_init_baostock:133 - Baostock登录成功
+2026-02-26 14:37:07.722 | INFO     | ui.main_window:__init__:88 - 程序启动成功
+2026-02-26 14:37:07.808 | INFO     | __main__:main:36 - 程序启动
+2026-02-26 14:37:38.302 | INFO     | modules.query.data_fetcher:_fetch_from_sina:746 - sina获取数据成功: 512880
+2026-02-26 14:37:38.425 | INFO     | modules.query.data_fetcher:get_daily_data:820 - 获取数据成功: 512880, 共 727 条记录, 数据源: sina
+2026-02-26 14:37:38.426 | INFO     | modules.backtest.panel:_fetch_data_from_akshare:772 - 获取数据成功: 512880, 数据源: sina
+2026-02-26 14:37:38.447 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: 3d2a81ece92b28b94bb4cf9e21c1100d
+2026-02-26 14:37:38.448 | INFO     | modules.backtest.panel:_fetch_benchmark_from_akshare:787 - 获取基准指数数据成功
+2026-02-26 14:38:00.318 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: b832b6796af02f79ce287925819b3b04
+2026-02-26 14:38:00.319 | INFO     | modules.backtest.panel:_fetch_data_from_akshare:772 - 获取数据成功: 512880, 数据源: cache
+2026-02-26 14:38:00.320 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: 3d2a81ece92b28b94bb4cf9e21c1100d
+2026-02-26 14:38:00.320 | INFO     | modules.backtest.panel:_fetch_benchmark_from_akshare:787 - 获取基准指数数据成功
+2026-02-26 14:38:02.856 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: b832b6796af02f79ce287925819b3b04
+2026-02-26 14:38:02.857 | INFO     | modules.backtest.panel:_fetch_data_from_akshare:772 - 获取数据成功: 512880, 数据源: cache
+2026-02-26 14:38:02.860 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: 3d2a81ece92b28b94bb4cf9e21c1100d
+2026-02-26 14:38:02.861 | INFO     | modules.backtest.panel:_fetch_benchmark_from_akshare:787 - 获取基准指数数据成功
+2026-02-26 14:38:07.117 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: b832b6796af02f79ce287925819b3b04
+2026-02-26 14:38:07.119 | INFO     | modules.backtest.panel:_fetch_data_from_akshare:772 - 获取数据成功: 512880, 数据源: cache
+2026-02-26 14:38:07.120 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: 3d2a81ece92b28b94bb4cf9e21c1100d
+2026-02-26 14:38:07.121 | INFO     | modules.backtest.panel:_fetch_benchmark_from_akshare:787 - 获取基准指数数据成功
+2026-02-26 14:38:34.123 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: ff661f1c1cea61e6ca85c1eebc121ec3
+2026-02-26 14:38:34.123 | INFO     | modules.backtest.panel:_fetch_data_from_akshare:772 - 获取数据成功: 512880, 数据源: cache
+2026-02-26 14:38:34.125 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: fcf3134de1c57fbf4b7a3a48d809a914
+2026-02-26 14:38:34.126 | INFO     | modules.backtest.panel:_fetch_benchmark_from_akshare:787 - 获取基准指数数据成功
+2026-02-26 14:39:01.313 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: ff661f1c1cea61e6ca85c1eebc121ec3
+2026-02-26 14:39:01.313 | INFO     | modules.backtest.panel:_fetch_data_from_akshare:772 - 获取数据成功: 512880, 数据源: cache
+2026-02-26 14:39:01.315 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: fcf3134de1c57fbf4b7a3a48d809a914
+2026-02-26 14:39:01.316 | INFO     | modules.backtest.panel:_fetch_benchmark_from_akshare:787 - 获取基准指数数据成功
+2026-02-26 14:39:14.968 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: ff661f1c1cea61e6ca85c1eebc121ec3
+2026-02-26 14:39:14.969 | INFO     | modules.backtest.panel:_fetch_data_from_akshare:772 - 获取数据成功: 512880, 数据源: cache
+2026-02-26 14:39:14.971 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: fcf3134de1c57fbf4b7a3a48d809a914
+2026-02-26 14:39:14.971 | INFO     | modules.backtest.panel:_fetch_benchmark_from_akshare:787 - 获取基准指数数据成功
+2026-02-26 14:41:13.907 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: e199654ef3e6e33ba579cd89aa055cdb
+2026-02-26 14:41:13.910 | INFO     | modules.data.data_manager:add_search_history:115 - 添加搜索历史: 512880 证券ETF国泰
+2026-02-26 14:43:00.028 | INFO     | modules.query.data_fetcher:_fetch_from_sina:746 - sina获取数据成功: 000792
+2026-02-26 14:43:00.034 | INFO     | modules.query.data_fetcher:get_daily_data:820 - 获取数据成功: 000792, 共 484 条记录, 数据源: sina
+2026-02-26 14:43:00.036 | INFO     | modules.data.data_manager:add_search_history:115 - 添加搜索历史: 000792 盐湖股份
+2026-02-26 14:43:44.076 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: ff661f1c1cea61e6ca85c1eebc121ec3
+2026-02-26 14:43:44.078 | INFO     | modules.backtest.panel:_fetch_data_from_akshare:772 - 获取数据成功: 512880, 数据源: cache
+2026-02-26 14:43:44.079 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: fcf3134de1c57fbf4b7a3a48d809a914
+2026-02-26 14:43:44.079 | INFO     | modules.backtest.panel:_fetch_benchmark_from_akshare:787 - 获取基准指数数据成功
+2026-02-26 14:44:00.858 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: ff661f1c1cea61e6ca85c1eebc121ec3
+2026-02-26 14:44:00.859 | INFO     | modules.backtest.panel:_fetch_data_from_akshare:772 - 获取数据成功: 512880, 数据源: cache
+2026-02-26 14:44:00.861 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: fcf3134de1c57fbf4b7a3a48d809a914
+2026-02-26 14:44:00.861 | INFO     | modules.backtest.panel:_fetch_benchmark_from_akshare:787 - 获取基准指数数据成功
+2026-02-26 14:44:06.668 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: ff661f1c1cea61e6ca85c1eebc121ec3
+2026-02-26 14:44:06.668 | INFO     | modules.backtest.panel:_fetch_data_from_akshare:772 - 获取数据成功: 512880, 数据源: cache
+2026-02-26 14:44:06.671 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: fcf3134de1c57fbf4b7a3a48d809a914
+2026-02-26 14:44:06.671 | INFO     | modules.backtest.panel:_fetch_benchmark_from_akshare:787 - 获取基准指数数据成功
+2026-02-26 14:44:29.622 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: ff661f1c1cea61e6ca85c1eebc121ec3
+2026-02-26 14:44:29.622 | INFO     | modules.backtest.panel:_fetch_data_from_akshare:772 - 获取数据成功: 512880, 数据源: cache
+2026-02-26 14:44:29.624 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: fcf3134de1c57fbf4b7a3a48d809a914
+2026-02-26 14:44:29.625 | INFO     | modules.backtest.panel:_fetch_benchmark_from_akshare:787 - 获取基准指数数据成功
+2026-02-26 14:44:31.699 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: ff661f1c1cea61e6ca85c1eebc121ec3
+2026-02-26 14:44:31.701 | INFO     | modules.backtest.panel:_fetch_data_from_akshare:772 - 获取数据成功: 512880, 数据源: cache
+2026-02-26 14:44:31.703 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: fcf3134de1c57fbf4b7a3a48d809a914
+2026-02-26 14:44:31.703 | INFO     | modules.backtest.panel:_fetch_benchmark_from_akshare:787 - 获取基准指数数据成功
+2026-02-26 14:44:34.342 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: ff661f1c1cea61e6ca85c1eebc121ec3
+2026-02-26 14:44:34.343 | INFO     | modules.backtest.panel:_fetch_data_from_akshare:772 - 获取数据成功: 512880, 数据源: cache
+2026-02-26 14:44:34.344 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: fcf3134de1c57fbf4b7a3a48d809a914
+2026-02-26 14:44:34.346 | INFO     | modules.backtest.panel:_fetch_benchmark_from_akshare:787 - 获取基准指数数据成功
+2026-02-26 14:45:42.218 | INFO     | modules.query.data_fetcher:_fetch_from_sina:746 - sina获取数据成功: 000792
+2026-02-26 14:45:42.238 | INFO     | modules.query.data_fetcher:get_daily_data:820 - 获取数据成功: 000792, 共 727 条记录, 数据源: sina
+2026-02-26 14:45:42.240 | INFO     | modules.backtest.panel:_fetch_data_from_akshare:772 - 获取数据成功: 000792, 数据源: sina
+2026-02-26 14:45:42.242 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: 3d2a81ece92b28b94bb4cf9e21c1100d
+2026-02-26 14:45:42.243 | INFO     | modules.backtest.panel:_fetch_benchmark_from_akshare:787 - 获取基准指数数据成功
+2026-02-26 14:45:50.380 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: 86dddb8501a6c3ddc08a6a3714309274
+2026-02-26 14:45:50.380 | INFO     | modules.backtest.panel:_fetch_data_from_akshare:772 - 获取数据成功: 000792, 数据源: cache
+2026-02-26 14:45:50.383 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: 3d2a81ece92b28b94bb4cf9e21c1100d
+2026-02-26 14:45:50.383 | INFO     | modules.backtest.panel:_fetch_benchmark_from_akshare:787 - 获取基准指数数据成功
+2026-02-26 14:46:01.017 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: 86dddb8501a6c3ddc08a6a3714309274
+2026-02-26 14:46:01.017 | INFO     | modules.backtest.panel:_fetch_data_from_akshare:772 - 获取数据成功: 000792, 数据源: cache
+2026-02-26 14:46:01.020 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: 3d2a81ece92b28b94bb4cf9e21c1100d
+2026-02-26 14:46:01.020 | INFO     | modules.backtest.panel:_fetch_benchmark_from_akshare:787 - 获取基准指数数据成功
+2026-02-26 14:46:05.295 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: 86dddb8501a6c3ddc08a6a3714309274
+2026-02-26 14:46:05.295 | INFO     | modules.backtest.panel:_fetch_data_from_akshare:772 - 获取数据成功: 000792, 数据源: cache
+2026-02-26 14:46:05.298 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: 3d2a81ece92b28b94bb4cf9e21c1100d
+2026-02-26 14:46:05.298 | INFO     | modules.backtest.panel:_fetch_benchmark_from_akshare:787 - 获取基准指数数据成功
+2026-02-26 14:46:10.161 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: 86dddb8501a6c3ddc08a6a3714309274
+2026-02-26 14:46:10.161 | INFO     | modules.backtest.panel:_fetch_data_from_akshare:772 - 获取数据成功: 000792, 数据源: cache
+2026-02-26 14:46:10.164 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: 3d2a81ece92b28b94bb4cf9e21c1100d
+2026-02-26 14:46:10.164 | INFO     | modules.backtest.panel:_fetch_benchmark_from_akshare:787 - 获取基准指数数据成功
+2026-02-26 14:46:32.208 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: 86dddb8501a6c3ddc08a6a3714309274
+2026-02-26 14:46:32.209 | INFO     | modules.backtest.panel:_fetch_data_from_akshare:772 - 获取数据成功: 000792, 数据源: cache
+2026-02-26 14:46:32.211 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: 3d2a81ece92b28b94bb4cf9e21c1100d
+2026-02-26 14:46:32.211 | INFO     | modules.backtest.panel:_fetch_benchmark_from_akshare:787 - 获取基准指数数据成功
+2026-02-26 14:46:37.149 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: 86dddb8501a6c3ddc08a6a3714309274
+2026-02-26 14:46:37.151 | INFO     | modules.backtest.panel:_fetch_data_from_akshare:772 - 获取数据成功: 000792, 数据源: cache
+2026-02-26 14:46:37.152 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: 3d2a81ece92b28b94bb4cf9e21c1100d
+2026-02-26 14:46:37.152 | INFO     | modules.backtest.panel:_fetch_benchmark_from_akshare:787 - 获取基准指数数据成功
+2026-02-26 14:46:39.956 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: 86dddb8501a6c3ddc08a6a3714309274
+2026-02-26 14:46:39.956 | INFO     | modules.backtest.panel:_fetch_data_from_akshare:772 - 获取数据成功: 000792, 数据源: cache
+2026-02-26 14:46:39.957 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: 3d2a81ece92b28b94bb4cf9e21c1100d
+2026-02-26 14:46:39.957 | INFO     | modules.backtest.panel:_fetch_benchmark_from_akshare:787 - 获取基准指数数据成功

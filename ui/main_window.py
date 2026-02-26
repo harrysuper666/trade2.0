@@ -23,6 +23,7 @@ import pandas as pd
 from modules.query import DataFetcher, StockVisualizer
 from modules.strategy import TrendStrategy, AIAnalyzer
 from modules.trade import QMTTrader, PositionManager
+from modules.backtest import BacktestPanel
 from modules.data import DataManager
 from config.config import TRADING_CONFIG, CACHE_DIR
 
@@ -167,9 +168,12 @@ class MainWindow(QMainWindow):
                     }
                     signal = signal_map.get(position, '持有')
                     ai_score = ai_details.get('total_score', 0)
+                    price = df['close'].iloc[-1] if len(df) > 0 else 0
                     
                     favorites[i]['signal'] = signal
                     favorites[i]['ai_score'] = ai_score
+                    
+                    self.data_manager.save_signal_history(code, signal, ai_score, price)
             except Exception as e:
                 logger.warning(f"刷新收藏股票 {code} 失败: {e}")
         
@@ -285,6 +289,35 @@ class MainWindow(QMainWindow):
         
         search_group = QGroupBox("股票查询")
         search_layout = QVBoxLayout(search_group)
+        search_layout.setSpacing(3)
+        
+        type_layout = QHBoxLayout()
+        type_layout.addWidget(QLabel("类型:"))
+        self.stock_type_combo = QComboBox()
+        self.stock_type_combo.addItems(["A股", "ETF"])
+        self.stock_type_combo.currentTextChanged.connect(self._on_stock_type_changed)
+        type_layout.addWidget(self.stock_type_combo)
+        
+        self.etf_combo = QComboBox()
+        self.etf_combo.setEditable(True)
+        self.etf_combo.addItems([
+            "510300 - 沪深300ETF",
+            "510500 - 中证500ETF",
+            "510050 - 上证50ETF",
+            "515450 - 红利低波ETF",
+            "512880 - 证券ETF",
+            "512690 - 酒ETF",
+            "512480 - 半导体ETF",
+            "512760 - 芯片ETF",
+            "159915 - 创业板ETF",
+            "159949 - 创业板50ETF",
+            "159919 - 沪深300ETF",
+            "159922 - 中证500ETF"
+        ])
+        self.etf_combo.setVisible(False)
+        type_layout.addWidget(self.etf_combo)
+        type_layout.addStretch()
+        search_layout.addLayout(type_layout)
         
         input_layout = QHBoxLayout()
         self.stock_input = QLineEdit()
@@ -295,45 +328,49 @@ class MainWindow(QMainWindow):
         search_layout.addLayout(input_layout)
         
         date_layout = QHBoxLayout()
+        date_layout.addWidget(QLabel("日期:"))
         self.start_date = QDateEdit()
         self.start_date.setCalendarPopup(True)
         self.start_date.setDate(QDate.currentDate().addYears(-2))
+        self.start_date.setMaximumWidth(100)
+        date_layout.addWidget(self.start_date)
+        date_layout.addWidget(QLabel("-"))
         self.end_date = QDateEdit()
         self.end_date.setCalendarPopup(True)
         self.end_date.setDate(QDate.currentDate())
-        date_layout.addWidget(QLabel("开始:"))
-        date_layout.addWidget(self.start_date)
-        date_layout.addWidget(QLabel("结束:"))
+        self.end_date.setMaximumWidth(100)
         date_layout.addWidget(self.end_date)
-        search_layout.addLayout(date_layout)
         
-        quick_date_layout = QHBoxLayout()
-        quick_date_label = QLabel("快捷选择:")
-        self.quick_1month_btn = QPushButton("1个月")
-        self.quick_3month_btn = QPushButton("3个月")
+        date_layout.addWidget(QLabel("|"))
+        self.quick_1month_btn = QPushButton("1月")
+        self.quick_1month_btn.setMaximumWidth(35)
+        self.quick_3month_btn = QPushButton("3月")
+        self.quick_3month_btn.setMaximumWidth(35)
         self.quick_1year_btn = QPushButton("1年")
+        self.quick_1year_btn.setMaximumWidth(35)
         self.quick_2year_btn = QPushButton("2年")
-        quick_date_layout.addWidget(quick_date_label)
-        quick_date_layout.addWidget(self.quick_1month_btn)
-        quick_date_layout.addWidget(self.quick_3month_btn)
-        quick_date_layout.addWidget(self.quick_1year_btn)
-        quick_date_layout.addWidget(self.quick_2year_btn)
-        quick_date_layout.addStretch()
-        search_layout.addLayout(quick_date_layout)
+        self.quick_2year_btn.setMaximumWidth(35)
+        date_layout.addWidget(self.quick_1month_btn)
+        date_layout.addWidget(self.quick_3month_btn)
+        date_layout.addWidget(self.quick_1year_btn)
+        date_layout.addWidget(self.quick_2year_btn)
+        date_layout.addStretch()
+        search_layout.addLayout(date_layout)
         
         layout.addWidget(search_group)
         
         history_group = QGroupBox("历史记录")
         history_layout = QVBoxLayout(history_group)
+        history_layout.setSpacing(3)
         self.recent_list = QListWidget()
-        self.recent_list.setMaximumHeight(100)
+        self.recent_list.setMaximumHeight(80)
         self.recent_list.setStyleSheet("""
             QListWidget {
                 border: 1px solid #bdc3c7;
                 border-radius: 4px;
             }
             QListWidget::item {
-                padding: 4px;
+                padding: 2px;
                 border-bottom: 1px solid #ecf0f1;
             }
             QListWidget::item:hover {
@@ -347,14 +384,19 @@ class MainWindow(QMainWindow):
         self.recent_list.itemDoubleClicked.connect(self._on_recent_item_double_clicked)
         history_layout.addWidget(self.recent_list)
         
-        clear_history_btn = QPushButton("清空历史")
+        clear_history_btn = QPushButton("清空")
+        clear_history_btn.setMaximumWidth(50)
         clear_history_btn.setStyleSheet("background-color: #e74c3c; color: white;")
         clear_history_btn.clicked.connect(self._clear_history)
-        history_layout.addWidget(clear_history_btn)
+        clear_layout = QHBoxLayout()
+        clear_layout.addStretch()
+        clear_layout.addWidget(clear_history_btn)
+        history_layout.addLayout(clear_layout)
         layout.addWidget(history_group)
         
         favorites_group = QGroupBox("收藏栏")
         favorites_layout = QVBoxLayout(favorites_group)
+        favorites_layout.setSpacing(3)
         
         self.favorites_table = QTableWidget()
         self.favorites_table.setColumnCount(4)
@@ -364,7 +406,7 @@ class MainWindow(QMainWindow):
         self.favorites_table.horizontalHeader().setSectionResizeMode(2, QHeaderView.ResizeToContents)
         self.favorites_table.horizontalHeader().setSectionResizeMode(3, QHeaderView.ResizeToContents)
         self.favorites_table.verticalHeader().setVisible(False)
-        self.favorites_table.setMaximumHeight(180)
+        self.favorites_table.setMaximumHeight(120)
         self.favorites_table.setStyleSheet("""
             QTableWidget {
                 border: 1px solid #bdc3c7;
@@ -372,7 +414,7 @@ class MainWindow(QMainWindow):
                 gridline-color: #ecf0f1;
             }
             QTableWidget::item {
-                padding: 2px;
+                padding: 1px;
             }
             QTableWidget::item:selected {
                 background-color: #3498db;
@@ -381,28 +423,37 @@ class MainWindow(QMainWindow):
             QHeaderView::section {
                 background-color: #27ae60;
                 color: white;
-                padding: 4px;
+                padding: 2px;
                 border: none;
                 font-weight: bold;
+                font-size: 11px;
             }
         """)
         self.favorites_table.cellDoubleClicked.connect(self._on_favorite_table_double_clicked)
         favorites_layout.addWidget(self.favorites_table)
         
         fav_btn_layout = QHBoxLayout()
-        self.add_favorite_btn = QPushButton("收藏当前")
+        self.add_favorite_btn = QPushButton("收藏")
+        self.add_favorite_btn.setMaximumWidth(50)
         self.add_favorite_btn.setStyleSheet("background-color: #27ae60; color: white;")
-        self.remove_favorite_btn = QPushButton("移除选中")
+        self.remove_favorite_btn = QPushButton("移除")
+        self.remove_favorite_btn.setMaximumWidth(50)
         self.remove_favorite_btn.setStyleSheet("background-color: #e74c3c; color: white;")
-        self.refresh_favorites_btn = QPushButton("刷新数据")
+        self.refresh_favorites_btn = QPushButton("刷新")
+        self.refresh_favorites_btn.setMaximumWidth(50)
         self.refresh_favorites_btn.setStyleSheet("background-color: #3498db; color: white;")
+        self.signal_trend_btn = QPushButton("信号趋势")
+        self.signal_trend_btn.setMaximumWidth(70)
+        self.signal_trend_btn.setStyleSheet("background-color: #9b59b6; color: white;")
         fav_btn_layout.addWidget(self.add_favorite_btn)
         fav_btn_layout.addWidget(self.remove_favorite_btn)
         fav_btn_layout.addWidget(self.refresh_favorites_btn)
+        fav_btn_layout.addWidget(self.signal_trend_btn)
+        fav_btn_layout.addStretch()
         favorites_layout.addLayout(fav_btn_layout)
         
         self.refresh_time_label = QLabel("刷新时间: --")
-        self.refresh_time_label.setStyleSheet("color: #7f8c8d; font-size: 11px;")
+        self.refresh_time_label.setStyleSheet("color: #7f8c8d; font-size: 10px;")
         favorites_layout.addWidget(self.refresh_time_label)
         
         layout.addWidget(favorites_group)
@@ -793,6 +844,146 @@ class MainWindow(QMainWindow):
                 self.data_manager.remove_favorite(code)
                 self._load_favorites()
     
+    def _show_signal_trend(self):
+        """显示信号趋势图"""
+        current_row = self.favorites_table.currentRow()
+        if current_row < 0:
+            QMessageBox.warning(self, "提示", "请先选择一只股票")
+            return
+        
+        code_item = self.favorites_table.item(current_row, 0)
+        name_item = self.favorites_table.item(current_row, 1)
+        if not code_item:
+            return
+        
+        code = code_item.text()
+        name = name_item.text() if name_item else code
+        
+        signal_history = self.data_manager.get_signal_history(code, 60)
+        
+        if not signal_history:
+            QMessageBox.warning(self, "提示", f"{code} 暂无信号历史记录，请先刷新数据")
+            return
+        
+        try:
+            price_df = self.data_fetcher.get_daily_data(code)
+        except:
+            price_df = None
+        
+        self._create_signal_trend_dialog(code, name, signal_history, price_df)
+    
+    def _create_signal_trend_dialog(self, code: str, name: str, signal_history: list, price_df):
+        """创建信号趋势图对话框"""
+        from PyQt5.QtWidgets import QDialog, QVBoxLayout, QHBoxLayout, QComboBox, QLabel
+        
+        dialog = QDialog(self)
+        dialog.setWindowTitle(f"{code} {name} - 信号趋势图")
+        dialog.setMinimumSize(1000, 700)
+        
+        layout = QVBoxLayout(dialog)
+        
+        control_layout = QHBoxLayout()
+        period_label = QLabel("显示周期:")
+        period_combo = QComboBox()
+        period_combo.addItems(["近30天", "近60天", "近90天", "全部"])
+        period_combo.setCurrentIndex(1)
+        control_layout.addWidget(period_label)
+        control_layout.addWidget(period_combo)
+        control_layout.addStretch()
+        layout.addLayout(control_layout)
+        
+        canvas = ChartCanvas(figsize=(12, 8), parent=dialog)
+        layout.addWidget(canvas)
+        
+        def update_chart():
+            period_map = {"近30天": 30, "近60天": 60, "近90天": 90, "全部": 365}
+            days = period_map.get(period_combo.currentText(), 60)
+            history = signal_history[-days:] if len(signal_history) > days else signal_history
+            self._draw_signal_trend(canvas, code, name, history, price_df)
+        
+        period_combo.currentTextChanged.connect(update_chart)
+        update_chart()
+        
+        dialog.exec_()
+    
+    def _draw_signal_trend(self, canvas, code: str, name: str, signal_history: list, price_df):
+        """绘制信号趋势图"""
+        import matplotlib.pyplot as plt
+        import matplotlib.dates as mdates
+        from datetime import datetime
+        
+        canvas.clear()
+        
+        dates = [datetime.strptime(h['date'], '%Y-%m-%d') for h in signal_history]
+        ai_scores = [h.get('ai_score', 0) for h in signal_history]
+        signals = [h.get('signal', '持有') for h in signal_history]
+        prices = [h.get('price', 0) for h in signal_history]
+        
+        signal_values = []
+        for s in signals:
+            if '强烈买入' in s:
+                signal_values.append(2)
+            elif '买入' in s:
+                signal_values.append(1)
+            elif '持有' in s:
+                signal_values.append(0)
+            elif '卖出' in s:
+                signal_values.append(-1)
+            elif '强烈卖出' in s:
+                signal_values.append(-2)
+            else:
+                signal_values.append(0)
+        
+        fig = canvas.fig
+        
+        if price_df is not None and len(price_df) > 0:
+            ax1 = fig.add_subplot(3, 1, 1)
+            ax1.plot(price_df['date'], price_df['close'], color='#2E4B88', linewidth=1.5, label='收盘价')
+            
+            for i, (d, sv, p) in enumerate(zip(dates, signal_values, prices)):
+                if sv >= 1:
+                    ax1.scatter(d, p, color='#E53E3E', marker='^', s=100, zorder=5, alpha=0.8)
+                elif sv <= -1:
+                    ax1.scatter(d, p, color='#3182CE', marker='v', s=100, zorder=5, alpha=0.8)
+            
+            ax1.set_ylabel('价格', fontsize=10)
+            ax1.set_title(f'{code} {name} K线与买卖信号', fontsize=12, fontweight='bold')
+            ax1.legend(loc='upper left')
+            ax1.grid(True, alpha=0.3)
+            ax1.xaxis.set_major_formatter(mdates.DateFormatter('%m-%d'))
+        else:
+            ax1 = fig.add_subplot(3, 1, 1)
+            ax1.plot(dates, prices, color='#2E4B88', linewidth=1.5, label='价格')
+            ax1.set_ylabel('价格', fontsize=10)
+            ax1.set_title(f'{code} {name} 价格走势', fontsize=12, fontweight='bold')
+            ax1.legend(loc='upper left')
+            ax1.grid(True, alpha=0.3)
+        
+        ax2 = fig.add_subplot(3, 1, 2)
+        colors = ['#38A169' if s >= 60 else '#D69E2E' if s >= 40 else '#E53E3E' for s in ai_scores]
+        ax2.bar(dates, ai_scores, color=colors, alpha=0.7, width=0.8)
+        ax2.axhline(y=60, color='#38A169', linestyle='--', linewidth=1, label='强势线(60)')
+        ax2.axhline(y=40, color='#E53E3E', linestyle='--', linewidth=1, label='弱势线(40)')
+        ax2.set_ylabel('AI置信分数', fontsize=10)
+        ax2.set_title('AI置信分数趋势', fontsize=11)
+        ax2.set_ylim(0, 100)
+        ax2.legend(loc='upper left')
+        ax2.grid(True, alpha=0.3)
+        
+        ax3 = fig.add_subplot(3, 1, 3)
+        signal_colors = ['#E53E3E' if sv >= 1 else '#3182CE' if sv <= -1 else '#718096' for sv in signal_values]
+        ax3.scatter(dates, signal_values, c=signal_colors, s=50, alpha=0.8)
+        ax3.plot(dates, signal_values, color='#718096', linewidth=1, alpha=0.5)
+        ax3.axhline(y=0, color='#D1D9E6', linestyle='-', linewidth=1)
+        ax3.set_yticks([-2, -1, 0, 1, 2])
+        ax3.set_yticklabels(['强烈卖出', '卖出', '持有', '买入', '强烈买入'])
+        ax3.set_ylabel('信号强度', fontsize=10)
+        ax3.set_title('买卖信号变化', fontsize=11)
+        ax3.grid(True, alpha=0.3)
+        
+        fig.tight_layout()
+        canvas.draw()
+    
     def _create_right_panel(self) -> QWidget:
         """创建右侧面板"""
         panel = QWidget()
@@ -956,6 +1147,9 @@ class MainWindow(QMainWindow):
         position_tab = self._create_position_tab()
         self.tabs.addTab(position_tab, "持仓管理")
         
+        self.backtest_panel = BacktestPanel()
+        self.tabs.addTab(self.backtest_panel, "回测工具")
+        
         layout.addWidget(self.tabs)
         
         return panel
@@ -1061,6 +1255,7 @@ class MainWindow(QMainWindow):
         self.add_favorite_btn.clicked.connect(self._add_to_favorites)
         self.remove_favorite_btn.clicked.connect(self._remove_from_favorites)
         self.refresh_favorites_btn.clicked.connect(self._refresh_favorites_data)
+        self.signal_trend_btn.clicked.connect(self._show_signal_trend)
     
     def _set_quick_date(self, months: int):
         """设置快捷日期范围
@@ -1092,9 +1287,25 @@ class MainWindow(QMainWindow):
             self.chart_canvas.figure.savefig(file_path, dpi=150, bbox_inches='tight')
             self.kline_info_label.setText(f"图表已导出: {file_path}")
     
+    def _on_stock_type_changed(self, stock_type: str):
+        """切换股票类型"""
+        if stock_type == "ETF":
+            self.stock_input.setVisible(False)
+            self.etf_combo.setVisible(True)
+        else:
+            self.stock_input.setVisible(True)
+            self.etf_combo.setVisible(False)
+    
     def _on_search(self):
         """搜索股票"""
-        keyword = self.stock_input.text().strip()
+        stock_type = self.stock_type_combo.currentText()
+        
+        if stock_type == "ETF":
+            etf_text = self.etf_combo.currentText()
+            keyword = etf_text.split(" - ")[0].strip() if " - " in etf_text else etf_text.strip()
+        else:
+            keyword = self.stock_input.text().strip()
+        
         if not keyword:
             return
         

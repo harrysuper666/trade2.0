@@ -1,0 +1,52 @@
+2026-02-26 11:06:30.496 | INFO     | modules.query.tushare_source:_init_connection:21 - Tushare连接成功
+2026-02-26 11:06:30.636 | INFO     | modules.query.data_fetcher:_init_baostock:50 - Baostock登录成功
+2026-02-26 11:06:30.636 | WARNING  | modules.trade.qmt_trader:_init_qmt:103 - QMT配置不完整，将使用模拟模式
+2026-02-26 11:06:31.047 | INFO     | modules.query.tushare_source:_init_connection:21 - Tushare连接成功
+2026-02-26 11:06:31.964 | INFO     | modules.query.data_fetcher:_init_baostock:50 - Baostock登录成功
+2026-02-26 11:06:32.005 | INFO     | ui.main_window:__init__:88 - 程序启动成功
+2026-02-26 11:06:32.220 | INFO     | __main__:main:36 - 程序启动
+2026-02-26 11:07:25.677 | ERROR    | modules.query.tushare_source:get_fund_daily:134 - Tushare获取ETF日线失败 510300.SH: 抱歉，您没有接口访问权限，权限的具体详情访问：https://tushare.pro/document/1?doc_id=108。
+2026-02-26 11:07:25.798 | ERROR    | modules.query.tushare_source:get_fund_daily:134 - Tushare获取ETF日线失败 510300.SH: 抱歉，您没有接口访问权限，权限的具体详情访问：https://tushare.pro/document/1?doc_id=108。
+2026-02-26 11:07:25.910 | ERROR    | modules.query.tushare_source:get_fund_daily:134 - Tushare获取ETF日线失败 510300.SH: 抱歉，您没有接口访问权限，权限的具体详情访问：https://tushare.pro/document/1?doc_id=108。
+2026-02-26 11:07:25.912 | INFO     | modules.query.data_fetcher:get_daily_data:568 - 数据源 tushare 失败，尝试下一个数据源...
+2026-02-26 11:07:25.913 | WARNING  | modules.query.data_fetcher:get_daily_data:564 - 数据源 tushare_old 获取失败 (重试 1/3): 'tushare_old'
+2026-02-26 11:07:26.913 | WARNING  | modules.query.data_fetcher:get_daily_data:564 - 数据源 tushare_old 获取失败 (重试 2/3): 'tushare_old'
+2026-02-26 11:07:27.915 | WARNING  | modules.query.data_fetcher:get_daily_data:564 - 数据源 tushare_old 获取失败 (重试 3/3): 'tushare_old'
+2026-02-26 11:07:27.917 | INFO     | modules.query.data_fetcher:get_daily_data:568 - 数据源 tushare_old 失败，尝试下一个数据源...
+2026-02-26 11:07:27.917 | WARNING  | modules.query.data_fetcher:get_daily_data:564 - 数据源 baostock 获取失败 (重试 1/3): 'baostock'
+2026-02-26 11:07:28.919 | WARNING  | modules.query.data_fetcher:get_daily_data:564 - 数据源 baostock 获取失败 (重试 2/3): 'baostock'
+2026-02-26 11:07:29.920 | WARNING  | modules.query.data_fetcher:get_daily_data:564 - 数据源 baostock 获取失败 (重试 3/3): 'baostock'
+2026-02-26 11:07:29.921 | INFO     | modules.query.data_fetcher:get_daily_data:568 - 数据源 baostock 失败，尝试下一个数据源...
+2026-02-26 11:07:30.295 | WARNING  | modules.query.data_fetcher:_fetch_from_akshare_em:316 - akshare_em获取ETF失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-02-26 11:07:30.637 | WARNING  | modules.query.data_fetcher:_fetch_from_akshare_em:335 - akshare_em获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-02-26 11:07:30.972 | WARNING  | modules.query.data_fetcher:_fetch_from_akshare_em:316 - akshare_em获取ETF失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-02-26 11:07:31.314 | WARNING  | modules.query.data_fetcher:_fetch_from_akshare_em:335 - akshare_em获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-02-26 11:07:31.650 | WARNING  | modules.query.data_fetcher:_fetch_from_akshare_em:316 - akshare_em获取ETF失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-02-26 11:07:31.999 | WARNING  | modules.query.data_fetcher:_fetch_from_akshare_em:335 - akshare_em获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-02-26 11:07:32.001 | INFO     | modules.query.data_fetcher:get_daily_data:568 - 数据源 akshare_em 失败，尝试下一个数据源...
+2026-02-26 11:07:33.200 | INFO     | modules.query.data_fetcher:get_daily_data:568 - 数据源 akshare_sina 失败，尝试下一个数据源...
+2026-02-26 11:07:33.225 | WARNING  | modules.query.data_fetcher:_fetch_from_eastmoney:441 - eastmoney获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-02-26 11:07:33.248 | WARNING  | modules.query.data_fetcher:_fetch_from_eastmoney:441 - eastmoney获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-02-26 11:07:33.275 | WARNING  | modules.query.data_fetcher:_fetch_from_eastmoney:441 - eastmoney获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-02-26 11:07:33.275 | INFO     | modules.query.data_fetcher:get_daily_data:568 - 数据源 eastmoney 失败，尝试下一个数据源...
+2026-02-26 11:07:33.517 | INFO     | modules.query.data_fetcher:get_daily_data:568 - 数据源 sina 失败，尝试下一个数据源...
+2026-02-26 11:07:33.520 | ERROR    | modules.query.data_fetcher:get_daily_data:591 - 无法获取数据: 510300，所有数据源失败且无可用缓存
+2026-02-26 11:07:42.341 | ERROR    | modules.query.tushare_source:get_stock_daily:70 - Tushare获取股票日线失败 002371.SZ: 抱歉，您没有接口访问权限，权限的具体详情访问：https://tushare.pro/document/1?doc_id=108。
+2026-02-26 11:07:42.475 | ERROR    | modules.query.tushare_source:get_stock_daily:70 - Tushare获取股票日线失败 002371.SZ: 抱歉，您没有接口访问权限，权限的具体详情访问：https://tushare.pro/document/1?doc_id=108。
+2026-02-26 11:07:42.613 | ERROR    | modules.query.tushare_source:get_stock_daily:70 - Tushare获取股票日线失败 002371.SZ: 抱歉，您没有接口访问权限，权限的具体详情访问：https://tushare.pro/document/1?doc_id=108。
+2026-02-26 11:07:42.615 | INFO     | modules.query.data_fetcher:get_daily_data:568 - 数据源 tushare 失败，尝试下一个数据源...
+2026-02-26 11:07:42.615 | WARNING  | modules.query.data_fetcher:get_daily_data:564 - 数据源 tushare_old 获取失败 (重试 1/3): 'tushare_old'
+2026-02-26 11:07:43.617 | WARNING  | modules.query.data_fetcher:get_daily_data:564 - 数据源 tushare_old 获取失败 (重试 2/3): 'tushare_old'
+2026-02-26 11:07:44.618 | WARNING  | modules.query.data_fetcher:get_daily_data:564 - 数据源 tushare_old 获取失败 (重试 3/3): 'tushare_old'
+2026-02-26 11:07:44.618 | INFO     | modules.query.data_fetcher:get_daily_data:568 - 数据源 tushare_old 失败，尝试下一个数据源...
+2026-02-26 11:07:44.618 | WARNING  | modules.query.data_fetcher:get_daily_data:564 - 数据源 baostock 获取失败 (重试 1/3): 'baostock'
+2026-02-26 11:07:45.620 | WARNING  | modules.query.data_fetcher:get_daily_data:564 - 数据源 baostock 获取失败 (重试 2/3): 'baostock'
+2026-02-26 11:07:46.621 | WARNING  | modules.query.data_fetcher:get_daily_data:564 - 数据源 baostock 获取失败 (重试 3/3): 'baostock'
+2026-02-26 11:07:46.622 | INFO     | modules.query.data_fetcher:get_daily_data:568 - 数据源 baostock 失败，尝试下一个数据源...
+2026-02-26 11:07:46.623 | INFO     | modules.query.data_fetcher:get_daily_data:543 - 跳过数据源 akshare_em（失败次数过多）
+2026-02-26 11:07:46.623 | INFO     | modules.query.data_fetcher:get_daily_data:568 - 数据源 akshare_sina 失败，尝试下一个数据源...
+2026-02-26 11:07:46.624 | INFO     | modules.query.data_fetcher:get_daily_data:543 - 跳过数据源 eastmoney（失败次数过多）
+2026-02-26 11:07:46.789 | INFO     | modules.query.data_fetcher:_fetch_from_sina:487 - sina获取数据成功: 002371
+2026-02-26 11:07:46.793 | INFO     | modules.query.data_fetcher:get_daily_data:558 - 数据已缓存: D:\trae\trade\trade2.0\data\cache\002371_20240226_20260226.csv
+2026-02-26 11:07:46.793 | INFO     | modules.query.data_fetcher:get_daily_data:560 - 获取数据成功: 002371, 共 484 条记录, 数据源: sina
+2026-02-26 11:07:46.795 | INFO     | modules.data.data_manager:add_search_history:115 - 添加搜索历史: 002371 北方华创

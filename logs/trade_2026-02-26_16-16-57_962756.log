@@ -1,0 +1,28 @@
+2026-02-26 16:17:00.939 | INFO     | modules.query.tushare_source:_init_connection:21 - Tushare连接成功
+2026-02-26 16:17:01.107 | INFO     | modules.query.data_fetcher:_init_baostock:133 - Baostock登录成功
+2026-02-26 16:17:01.109 | WARNING  | modules.trade.qmt_trader:_init_qmt:103 - QMT配置不完整，将使用模拟模式
+2026-02-26 16:17:01.734 | INFO     | modules.query.tushare_source:_init_connection:21 - Tushare连接成功
+2026-02-26 16:17:02.191 | INFO     | modules.query.data_fetcher:_init_baostock:133 - Baostock登录成功
+2026-02-26 16:17:02.278 | INFO     | ui.main_window:__init__:88 - 程序启动成功
+2026-02-26 16:17:02.527 | INFO     | __main__:main:36 - 程序启动
+2026-02-26 16:17:12.272 | INFO     | modules.query.data_fetcher:_fetch_from_sina:746 - sina获取数据成功: 000001
+2026-02-26 16:17:12.398 | INFO     | modules.query.data_fetcher:get_daily_data:820 - 获取数据成功: 000001, 共 485 条记录, 数据源: sina
+2026-02-26 16:17:12.410 | INFO     | modules.data.data_manager:add_search_history:115 - 添加搜索历史: 000001 平安银行
+2026-02-26 16:17:17.415 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: faa874d1f409cc8e31089aa6e3094810
+2026-02-26 16:17:17.533 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: 89dab438484ef1dab3fe937679327a4c
+2026-02-26 16:17:17.648 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: c693a9909bd80ca18798a4354d0b41ed
+2026-02-26 16:17:17.764 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: 312e16d8f8043b0665eb6c8ab139537f
+2026-02-26 16:17:17.885 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: 7cad4272a054a1d70a0216845d0d3008
+2026-02-26 16:17:18.006 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: 21173e4e9b3d0c5900b28fd0eab178a2
+2026-02-26 16:17:18.129 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: 3e904c1b3f7958c345f5f6afa7c87739
+2026-02-26 16:17:18.247 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: efdce01e78078725aac8216c4d79d79d
+2026-02-26 16:17:18.372 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: 1a04dfc0de6257f32d618bd3bc573865
+2026-02-26 16:17:18.496 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: 8e14e6294668f390b547b283b0463793
+2026-02-26 16:17:18.615 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: 3b9a2f3c1112f942e0fec09e0449c299
+2026-02-26 16:17:18.731 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: 5bbbd5df726400f66526e13b81359fb2
+2026-02-26 16:17:23.180 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: 253bba9dc4734722c2d0f3045f75afd2
+2026-02-26 16:17:23.181 | INFO     | modules.data.data_manager:add_search_history:115 - 添加搜索历史: 000001 平安银行
+2026-02-26 16:17:24.246 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: faa874d1f409cc8e31089aa6e3094810
+2026-02-26 16:17:50.512 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: 759083bad4b6aab35173a6008e3021cb
+2026-02-26 16:17:50.515 | INFO     | modules.data.data_manager:add_search_history:115 - 添加搜索历史: 000002 万  科Ａ
+2026-02-26 16:17:51.421 | INFO     | modules.query.data_fetcher:_load_from_cache:122 - 从缓存加载数据: 89dab438484ef1dab3fe937679327a4c

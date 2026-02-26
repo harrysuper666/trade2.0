@@ -1,0 +1,23 @@
+2026-02-26 08:24:49.821 | WARNING  | modules.trade.qmt_trader:_init_qmt:103 - QMT配置不完整，将使用模拟模式
+2026-02-26 08:24:50.442 | INFO     | ui.main_window:__init__:87 - 程序启动成功
+2026-02-26 08:24:50.665 | INFO     | __main__:main:36 - 程序启动
+2026-02-26 08:25:01.432 | WARNING  | modules.query.data_fetcher:_fetch_from_akshare_em:161 - akshare_em获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-02-26 08:25:01.801 | WARNING  | modules.query.data_fetcher:_fetch_from_akshare_em:161 - akshare_em获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-02-26 08:25:02.141 | WARNING  | modules.query.data_fetcher:_fetch_from_akshare_em:161 - akshare_em获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-02-26 08:25:02.141 | INFO     | modules.query.data_fetcher:get_daily_data:368 - 数据源 akshare_em 失败，尝试下一个数据源...
+2026-02-26 08:25:02.141 | INFO     | modules.query.data_fetcher:get_daily_data:368 - 数据源 akshare_sina 失败，尝试下一个数据源...
+2026-02-26 08:25:02.164 | WARNING  | modules.query.data_fetcher:_fetch_from_eastmoney:242 - eastmoney获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-02-26 08:25:02.185 | WARNING  | modules.query.data_fetcher:_fetch_from_eastmoney:242 - eastmoney获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-02-26 08:25:02.226 | WARNING  | modules.query.data_fetcher:_fetch_from_eastmoney:242 - eastmoney获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-02-26 08:25:02.228 | INFO     | modules.query.data_fetcher:get_daily_data:368 - 数据源 eastmoney 失败，尝试下一个数据源...
+2026-02-26 08:25:02.386 | INFO     | modules.query.data_fetcher:_fetch_from_sina:288 - sina获取数据成功: 000002
+2026-02-26 08:25:02.397 | INFO     | modules.query.data_fetcher:get_daily_data:358 - 数据已缓存: D:\trae\trade\trade2.0\data\cache\000002_20240226_20260226.csv
+2026-02-26 08:25:02.397 | INFO     | modules.query.data_fetcher:get_daily_data:360 - 获取数据成功: 000002, 共 484 条记录, 数据源: sina
+2026-02-26 08:25:02.422 | INFO     | modules.data.data_manager:add_search_history:115 - 添加搜索历史: 000002 万  科Ａ
+2026-02-26 08:25:41.466 | INFO     | modules.query.data_fetcher:get_daily_data:343 - 跳过数据源 akshare_em（失败次数过多）
+2026-02-26 08:25:41.468 | INFO     | modules.query.data_fetcher:get_daily_data:368 - 数据源 akshare_sina 失败，尝试下一个数据源...
+2026-02-26 08:25:41.468 | INFO     | modules.query.data_fetcher:get_daily_data:343 - 跳过数据源 eastmoney（失败次数过多）
+2026-02-26 08:25:41.648 | INFO     | modules.query.data_fetcher:_fetch_from_sina:288 - sina获取数据成功: 300308
+2026-02-26 08:25:41.652 | INFO     | modules.query.data_fetcher:get_daily_data:358 - 数据已缓存: D:\trae\trade\trade2.0\data\cache\300308_20240226_20260226.csv
+2026-02-26 08:25:41.652 | INFO     | modules.query.data_fetcher:get_daily_data:360 - 获取数据成功: 300308, 共 484 条记录, 数据源: sina
+2026-02-26 08:25:41.653 | INFO     | modules.data.data_manager:add_search_history:115 - 添加搜索历史: 300308 中际旭创
